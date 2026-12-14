@@ -99,6 +99,4 @@ Developed and validated on one workstation: NVIDIA RTX 4000 Ada (20 GB), Windows
 - mDeBERTa-v3: He et al., *DeBERTaV3*, 2021; model by M. Laurer (MIT).
 - Reciprocal rank fusion: Cormack, Clarke, Büttcher, SIGIR 2009. BM25: Robertson & Zaragoza, 2009.
 
-**Development note.** This repository was developed with AI assistance (Anthropic's Claude, recorded as `Co-Authored-By` in the commit history); the author reviewed and takes responsibility for the released content.
-
 Citation metadata for this repository: [`CITATION.cff`](CITATION.cff) (software citation only; there is no associated paper, venue or DOI).
