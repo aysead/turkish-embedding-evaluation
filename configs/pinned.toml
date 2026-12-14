@@ -1,0 +1,50 @@
+# Every external asset used by this repository, pinned to an immutable Hub revision (commit hash) and,
+# where files are downloaded, to a SHA-256. Changing a value here changes the experiment.
+
+[models.bilge]
+repo = "BILGEM-AI/Bilge-embedding-1B"          # gated: accept the Bilge Community License on the Hub first
+revision = "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16"
+license = "bilge-community-1.0 (Apache-2.0 base terms + additional terms; https://bilge.gov.tr/license)"
+safetensors_sha256 = "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f"
+modeling_code_sha256 = "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220"
+dim = 2048
+
+[models.e5]
+repo = "intfloat/multilingual-e5-small"
+revision = "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+license = "MIT"
+safetensors_sha256 = "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477"
+dim = 384
+
+[models.mdeberta]                                # optional task-trained reference, not an embedding baseline
+repo = "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli"
+revision = "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c"
+license = "MIT"
+
+[datasets.xquad]
+repo = "google/xquad"
+revision = "51adfef1c1287aab1d2d91b5bead9bcfb9c68583"
+license = "CC BY-SA 4.0"
+file = "xquad.tr/validation-00000-of-00001.parquet"
+sha256 = "6f788cc02246404a76bb890c3fc7beede9b6d4933f0fd23e841de95f7db3f5e9"
+
+[datasets.trglue]
+repo = "turkish-nlp-suite/TrGLUE"
+revision = "c3f11352f79c9cc9bea42a9ff4309097e4204fbc"
+license = "CC BY-SA 4.0"
+[datasets.trglue.files]
+train = { path = "mnli/train--00000-of-00001.jsonl", sha256 = "ad96058ff93ef196fd74455c720c5b4cbfe3647a43556fda5920d1bb034f5c37" }
+valid_matched = { path = "mnli/valid_matched--00000-of-00001.jsonl", sha256 = "2d5f86dbb8d88d8b573bce48e22358ab8afd0071ba9e1487d4583716c19a605d" }
+valid_mismatched = { path = "mnli/valid_mismatched--00000-of-00001.jsonl", sha256 = "04bd631098d2272644803e6486beeadf9ad9cbcca1f2a59adbf5288f7f27c877" }
+
+[datasets.xnli]
+repo = "facebook/xnli"
+revision = "b8dd5d7af51114dbda02c0e3f6133f332186418e"
+license = "CC BY-NC 4.0 (original XNLI release; the Hub card has no license field - verify at https://github.com/facebookresearch/XNLI)"
+[datasets.xnli.files]
+test = { path = "tr/test-00000-of-00001.parquet", sha256 = "e1cffb8f840d8862ab11f4727b975d408bf6f3370585cbb96733b5456902b89a" }
+validation = { path = "tr/validation-00000-of-00001.parquet", sha256 = "8e98b0590ff9ef4464621690f620f463288c6db079eb6210d84c9ec175f04607" }
+
+[data.role_reversal]
+# User-supplied file (git-ignored). The items of the original exploratory study are not distributed.
+file = "data/role_reversal/items.jsonl"

@@ -1,0 +1,179 @@
+{
+ "status": "EXPLORATORY; constructed provisional items; NOT human-validated NLI gold",
+ "n_items": 480,
+ "systems": {
+  "bilge": {
+   "by_family": {
+    "F1_acc_role": {
+     "n": 80,
+     "pair_acc_cosine": 0.65,
+     "pair_acc_P_entail": 0.5625,
+     "negatives_predicted_entailment": 1.0,
+     "positives_predicted_entailment": 1.0
+    },
+    "F2_dat_role": {
+     "n": 80,
+     "pair_acc_cosine": 0.6125,
+     "pair_acc_P_entail": 0.675,
+     "negatives_predicted_entailment": 0.925,
+     "positives_predicted_entailment": 0.975
+    },
+    "F3_abl_role": {
+     "n": 80,
+     "pair_acc_cosine": 0.25,
+     "pair_acc_P_entail": 0.4125,
+     "negatives_predicted_entailment": 0.9875,
+     "positives_predicted_entailment": 0.975
+    },
+    "F4_active_passive": {
+     "n": 80,
+     "pair_acc_cosine": 0.1625,
+     "pair_acc_P_entail": 0.475,
+     "negatives_predicted_entailment": 1.0,
+     "positives_predicted_entailment": 0.9875
+    },
+    "F5_negation": {
+     "n": 80,
+     "pair_acc_cosine": 1.0,
+     "pair_acc_P_entail": 1.0,
+     "negatives_predicted_entailment": 0.0,
+     "positives_predicted_entailment": 0.9625
+    },
+    "F6_focus_scope": {
+     "n": 80,
+     "pair_acc_cosine": 0.625,
+     "pair_acc_P_entail": 0.4375,
+     "negatives_predicted_entailment": 1.0,
+     "positives_predicted_entailment": 1.0
+    }
+   },
+   "pair_accuracy_cosine": {
+    "est": 0.55,
+    "ci95": [
+     0.4600798230684679,
+     0.6327475635711884
+    ]
+   },
+   "pair_accuracy_P_entail": {
+    "est": 0.59375,
+    "ci95": [
+     0.5291828793774319,
+     0.6546870353850728
+    ]
+   },
+   "negatives_predicted_entailment_rate": 0.81875,
+   "positives_predicted_entailment_rate": 0.9833333333333333
+  },
+  "e5": {
+   "by_family": {
+    "F1_acc_role": {
+     "n": 80,
+     "pair_acc_cosine": 0.275,
+     "pair_acc_P_entail": 0.475,
+     "negatives_predicted_entailment": 1.0,
+     "positives_predicted_entailment": 1.0
+    },
+    "F2_dat_role": {
+     "n": 80,
+     "pair_acc_cosine": 0.45,
+     "pair_acc_P_entail": 0.4875,
+     "negatives_predicted_entailment": 1.0,
+     "positives_predicted_entailment": 0.975
+    },
+    "F3_abl_role": {
+     "n": 80,
+     "pair_acc_cosine": 0.425,
+     "pair_acc_P_entail": 0.575,
+     "negatives_predicted_entailment": 1.0,
+     "positives_predicted_entailment": 1.0
+    },
+    "F4_active_passive": {
+     "n": 80,
+     "pair_acc_cosine": 0.2375,
+     "pair_acc_P_entail": 0.3875,
+     "negatives_predicted_entailment": 0.975,
+     "positives_predicted_entailment": 0.975
+    },
+    "F5_negation": {
+     "n": 80,
+     "pair_acc_cosine": 0.9375,
+     "pair_acc_P_entail": 0.9625,
+     "negatives_predicted_entailment": 0.1,
+     "positives_predicted_entailment": 1.0
+    },
+    "F6_focus_scope": {
+     "n": 80,
+     "pair_acc_cosine": 0.7125,
+     "pair_acc_P_entail": 0.5875,
+     "negatives_predicted_entailment": 0.6375,
+     "positives_predicted_entailment": 0.7
+    }
+   },
+   "pair_accuracy_cosine": {
+    "est": 0.50625,
+    "ci95": [
+     0.4390181682429069,
+     0.5822236286919831
+    ]
+   },
+   "pair_accuracy_P_entail": {
+    "est": 0.5791666666666667,
+    "ci95": [
+     0.518744212962963,
+     0.6403948747510743
+    ]
+   },
+   "negatives_predicted_entailment_rate": 0.7854166666666667,
+   "positives_predicted_entailment_rate": 0.9416666666666667
+  },
+  "mdeberta_reference": {
+   "by_family": {
+    "F1_acc_role": {
+     "n": 80,
+     "pair_acc_P_entail": 0.55,
+     "negatives_predicted_entailment": 0.9125,
+     "positives_predicted_entailment": 0.9375
+    },
+    "F2_dat_role": {
+     "n": 80,
+     "pair_acc_P_entail": 0.725,
+     "negatives_predicted_entailment": 0.775,
+     "positives_predicted_entailment": 0.975
+    },
+    "F3_abl_role": {
+     "n": 80,
+     "pair_acc_P_entail": 0.775,
+     "negatives_predicted_entailment": 0.8375,
+     "positives_predicted_entailment": 0.9625
+    },
+    "F4_active_passive": {
+     "n": 80,
+     "pair_acc_P_entail": 0.7,
+     "negatives_predicted_entailment": 1.0,
+     "positives_predicted_entailment": 1.0
+    },
+    "F5_negation": {
+     "n": 80,
+     "pair_acc_P_entail": 0.975,
+     "negatives_predicted_entailment": 0.025,
+     "positives_predicted_entailment": 0.95
+    },
+    "F6_focus_scope": {
+     "n": 80,
+     "pair_acc_P_entail": 0.5875,
+     "negatives_predicted_entailment": 1.0,
+     "positives_predicted_entailment": 1.0
+    }
+   },
+   "pair_accuracy_P_entail": {
+    "est": 0.71875,
+    "ci95": [
+     0.6510174204817062,
+     0.7819153511434931
+    ]
+   },
+   "negatives_predicted_entailment_rate": 0.7583333333333333,
+   "positives_predicted_entailment_rate": 0.9708333333333333
+  }
+ }
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below. It is a software repository only: there is no associated paper, publication venue or DOI."
+type: software
+title: "Turkish Embedding Evaluation: BİLGE Embeddings for Turkish Retrieval and NLI"
+abstract: "Reproducible evaluation code and results for the BİLGE-embedding-1B model on Turkish evidence retrieval (XQuAD-tr) and a frozen-embedding NLI probe (TrGLUE-MNLI, XNLI-tr). Independent third-party work; not affiliated with or endorsed by TÜBİTAK BİLGEM. Built with Bilge — https://bilge.gov.tr/license"
+authors:
+  - family-names: "DAĞCI"
+    given-names: "Ayşe Asena"
+license: Apache-2.0
+repository-code: "https://github.com/aysead/turkish-embedding-evaluation"
+keywords:
+  - Turkish
+  - embeddings
+  - information retrieval
+  - natural language inference
+  - reproducibility

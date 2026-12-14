@@ -1,0 +1,5 @@
+seed = 20261214
+bootstrap = 2000
+bilge_prompt = "sts"
+e5_prefix = "query: "
+batch_size = 64

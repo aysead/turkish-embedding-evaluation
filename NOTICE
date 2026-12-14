@@ -1,0 +1,12 @@
+Turkish Embedding Evaluation
+Copyright 2026 Ayşe Asena DAĞCI
+
+Original source code is licensed under the Apache License, Version 2.0 (see LICENSE).
+Original documentation, figures and aggregate result files are licensed under CC BY 4.0 (see LICENSE-docs.txt).
+
+Developed with AI assistance (Anthropic's Claude; see the Co-Authored-By trailer in the commit history).
+Independent third-party evaluation. Not affiliated with, endorsed or certified by TÜBİTAK or TÜBİTAK BİLGEM.
+Built with Bilge - https://bilge.gov.tr/license
+
+No third-party model weights or dataset text are distributed. Models and datasets used (BİLGE-embedding-1B under the Bilge Community License 1.0,
+multilingual-e5-small and mDeBERTa under MIT, XQuAD and TrGLUE under CC BY-SA 4.0, XNLI under CC BY-NC 4.0) remain under their own licenses; see docs/LICENSES.md.

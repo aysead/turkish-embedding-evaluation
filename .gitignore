@@ -1,0 +1,19 @@
+# user-supplied role-reversal items (not distributed)
+data/role_reversal/
+# local caches, embeddings, weights, secrets
+cache/
+outputs/
+*.npy
+*.npz
+*.pt
+*.safetensors
+*.onnx
+.env
+*.token
+hf_token*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/

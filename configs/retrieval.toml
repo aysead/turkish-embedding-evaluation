@@ -1,0 +1,15 @@
+seed = 20261214            # bootstrap seed
+bootstrap = 2000           # paragraph-cluster resamples
+rrf_k = 60                 # reciprocal-rank-fusion constant (Cormack et al.), equal weights, never tuned
+bm25_k1 = 1.2
+bm25_b = 0.75
+split_rule = "sha1('esv-v1|' + paragraph) parity: even -> dev, odd -> test"
+[bilge]
+dtype = "bfloat16"
+batch_size = 32
+query_prompt = "query"     # documents are encoded without a prompt
+[e5]
+max_seq_length = 512
+batch_size = 64
+query_prefix = "query: "
+passage_prefix = "passage: "

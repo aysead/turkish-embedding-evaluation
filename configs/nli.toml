@@ -1,0 +1,17 @@
+seed = 20261214
+bootstrap = 2000
+dev_modulus = 10           # dev = premises whose sha256(seed+premise) % 10 == 0 (premise-grouped)
+c_grid = [0.001, 0.01, 0.1, 1.0, 10.0]   # pre-registered grid; selection on dev macro-F1 only, ties -> smaller C
+lbfgs_max_iter = 150
+[bilge]
+dtype = "bfloat16"
+batch_size = 128
+prompt = "sts"             # same prompt on both sides of a pair
+[e5]
+dtype = "float32"
+batch_size = 256
+max_seq_length = 128
+prefix = "query: "         # both sides
+[reference_mdeberta]
+batch_size = 64
+max_length = 256
